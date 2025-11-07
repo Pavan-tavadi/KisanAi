@@ -5,6 +5,9 @@ import Market from "../pages/Market.jsx";
 import AIDiary from "../pages/AIDiary.jsx";
 import Community from "../pages/Community.jsx";
 import CropPrediction from "../pages/CropPrediction";
+import FertilizerRecommendation from "../pages/FertilizerRecommendation";
+import WarehouseFinder from "../pages/WarehouseFinder";
+import Weather from "../pages/Weather";
 
 export default function AppRouter() {
   return (
@@ -16,6 +19,9 @@ export default function AppRouter() {
         <Route path="/ai-diary" element={<AIDiary />} />
         <Route path="/community" element={<Community />} />
         <Route path="/crop-prediction" element={<CropPrediction />} />
+        <Route path="/fertilizer" element={<FertilizerRecommendation />} />
+        <Route path="/warehouse" element={<WarehouseFinder />} />
+        <Route path="/weather" element={<Weather />} />
       </Routes>
     </Router>
   );
