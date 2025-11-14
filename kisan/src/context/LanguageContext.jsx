@@ -1,9 +1,9 @@
-import React, { createContext, useContext, useState } from "react";
+import { createContext, useContext, useState } from "react";
 
 const LanguageContext = createContext();
 
 export function LanguageProvider({ children }) {
-  const [language, setLanguage] = useState("en"); // default English
+  const [language, setLanguage] = useState("en");
 
   return (
     <LanguageContext.Provider value={{ language, setLanguage }}>
